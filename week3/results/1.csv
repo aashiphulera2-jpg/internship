@@ -1,0 +1,5 @@
+table_name,row_count
+superstore_raw,9994
+customers,793
+products,1862
+orders,9993
