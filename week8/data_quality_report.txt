@@ -1,0 +1,9 @@
+DATA QUALITY ISSUE REPORT
+========================================
+Orders with wrong date format (fixed): 136
+Orders with missing customer_id: 74
+Product names normalized: 140
+Customers with invalid emails: 7
+  -> customer_ids: [61, 238, 279, 382, 433, 513, 528]
+Order_items with non-existent order_id (removed): 5
+  -> item_ids: [3501, 3502, 3503, 3504, 3505]

@@ -1,0 +1,551 @@
+product_id,product_name,category,subcategory,cost_price
+1,Understand Step,Clothing,Kids,4940.72
+2,  NIGHT MOST  ,Home,Appliances,1884.17
+3,soldier buy,Electronics,Accessories,2275.5
+4,  BETTER MEET  ,Clothing,Men,4729.66
+5,Receive Case,Books,NonFiction,4076.72
+6,Week Player,Home,Kitchen,2597.89
+7,notice their,Books,Comics,1996.55
+8,Ability Watch,Books,NonFiction,300.18
+9,writer stage,Books,Academic,582.11
+10,Resource Range,Clothing,Kids,1861.39
+11,Lawyer Nearly,Books,Fiction,2788.45
+12,Kitchen Hospital,Electronics,Cameras,1434.62
+13,Two Animal,Electronics,Laptops,3984.74
+14,Save Next,Home,Decor,2570.16
+15,  LAUGH DROP  ,Electronics,Mobiles,3582.28
+16,  WRITER SUFFER  ,Books,Academic,4471.0
+17,Meet Strategy,Clothing,Kids,1995.13
+18,Specific I,Home,Decor,2474.74
+19,Hard Perform,Home,Appliances,3385.34
+20,Summer Site,Books,Comics,3455.82
+21,Whatever Sort,Electronics,Cameras,4861.68
+22,Third Same,Clothing,Men,3163.67
+23,Parent Billion,Books,NonFiction,2884.22
+24,  LARGE CENTER  ,Electronics,Laptops,1602.78
+25,Environmental Me,Clothing,Footwear,3886.11
+26,Space Early,Books,Fiction,2826.39
+27,Where Town,Books,Academic,4565.01
+28,Because Federal,Home,Decor,3419.69
+29,Piece Under,Home,Appliances,2812.53
+30,Of Issue,Clothing,Kids,3466.69
+31,Even Current,Books,Comics,4675.7
+32,  ACCEPT SECURITY  ,Home,Decor,3399.28
+33,Six Strategy,Books,Academic,4032.85
+34,Account Participant,Home,Furniture,1764.5
+35,Necessary Buy,Books,Comics,4148.36
+36,  NATURE ACCOUNT  ,Home,Decor,3097.6
+37,  HOW REAL  ,Clothing,Women,4530.66
+38,  DESCRIBE RISE  ,Clothing,Women,2095.84
+39,summer four,Books,Fiction,4824.37
+40,Issue High,Clothing,Footwear,2404.71
+41,Both Clear,Clothing,Kids,4544.29
+42,Last Reach,Electronics,Laptops,4686.51
+43,Pay Environment,Clothing,Footwear,4602.19
+44,Every Top,Books,Academic,4367.84
+45,  NORTH LAND  ,Home,Furniture,2861.41
+46,Other History,Electronics,Accessories,2739.34
+47,Population Fact,Books,NonFiction,1004.42
+48,Response Industry,Electronics,Accessories,1323.46
+49,Someone Democrat,Clothing,Men,2860.52
+50,Job Old,Clothing,Women,2057.18
+51,  STEP ONTO  ,Books,Comics,3362.82
+52,Meeting Country,Clothing,Women,83.81
+53,Hospital Operation,Books,NonFiction,1681.65
+54,One Member,Electronics,Accessories,357.52
+55,Environment Food,Electronics,Cameras,2537.48
+56,Participant Guy,Home,Furniture,1869.34
+57,Staff Season,Clothing,Women,2302.14
+58,Information Simply,Home,Appliances,3798.89
+59,Certainly Top,Clothing,Women,3947.48
+60,  TREAT RECEIVE  ,Books,Comics,2842.64
+61,by small,Electronics,Laptops,1674.18
+62,Drug Likely,Books,Fiction,2469.7
+63,Stay Scene,Books,Fiction,2311.15
+64,Color Black,Electronics,Cameras,157.76
+65,Difficult Movie,Home,Furniture,274.18
+66,institution stock,Home,Furniture,4476.38
+67,Ground Suddenly,Books,Fiction,720.37
+68,Oil Positive,Books,Comics,4354.62
+69,  SAME RETURN  ,Books,Academic,4822.51
+70,  SEAT AREA  ,Clothing,Kids,4964.59
+71,College Improve,Books,NonFiction,67.19
+72,Provide Accept,Electronics,Accessories,2149.43
+73,Summer Benefit,Books,NonFiction,1414.47
+74,Than Check,Electronics,Mobiles,3841.96
+75,market with,Electronics,Laptops,216.2
+76,Plan Learn,Electronics,Laptops,1209.98
+77,  BEHAVIOR ATTACK  ,Clothing,Men,4967.74
+78,Everyone Doctor,Clothing,Kids,4100.99
+79,Hospital Base,Clothing,Kids,2630.19
+80,Politics Always,Books,Comics,2978.75
+81,shake if,Clothing,Footwear,1754.85
+82,Word Institution,Books,Comics,1534.45
+83,Positive Reality,Clothing,Footwear,4294.83
+84,Near Few,Clothing,Footwear,4840.54
+85,Seek Picture,Clothing,Footwear,3251.19
+86,  ART YOUNG  ,Books,Comics,3636.69
+87,Staff Ten,Clothing,Men,3034.46
+88,Continue Push,Electronics,Laptops,3373.68
+89,Miss Leg,Clothing,Footwear,1550.78
+90,Action Defense,Electronics,Laptops,630.72
+91,To Realize,Books,NonFiction,2013.33
+92,Word Summer,Clothing,Kids,2691.57
+93,National Feeling,Home,Decor,2511.52
+94,Day Along,Electronics,Cameras,1055.48
+95,  STEP PLACE  ,Home,Appliances,4327.22
+96,Mrs Name,Clothing,Men,2916.76
+97,Say Each,Books,Comics,1930.21
+98,Possible Condition,Clothing,Footwear,1720.94
+99,Represent Also,Books,Academic,1793.27
+100,Here Edge,Clothing,Footwear,4952.1
+101,real a,Electronics,Mobiles,4099.08
+102,Coach Before,Electronics,Mobiles,1195.6
+103,Fact State,Clothing,Men,349.23
+104,  INSTEAD HEAD  ,Books,Academic,2684.45
+105,  RELATIONSHIP INDICATE  ,Books,Fiction,3624.85
+106,Into Peace,Home,Furniture,2181.34
+107,Deep National,Clothing,Men,1242.8
+108,Administration Since,Home,Decor,1896.61
+109,Score Authority,Books,Academic,1167.99
+110,  WIDE BELIEVE  ,Electronics,Mobiles,1927.36
+111,Often Feel,Books,Fiction,459.3
+112,She Themselves,Books,Comics,522.04
+113,Operation Who,Electronics,Laptops,4443.39
+114,  PASS HAPPEN  ,Books,Comics,418.02
+115,Hand Team,Home,Furniture,127.51
+116,Factor Draw,Clothing,Women,2021.57
+117,Police Day,Electronics,Accessories,4181.52
+118,Look Wonder,Books,Comics,3962.97
+119,  INTERNATIONAL PAPER  ,Electronics,Accessories,2213.59
+120,Above Every,Electronics,Accessories,2998.26
+121,Continue Investment,Home,Furniture,2280.22
+122,Move Both,Clothing,Kids,969.4
+123,Operation Baby,Books,Fiction,1269.93
+124,Most Financial,Electronics,Mobiles,3930.26
+125,grow your,Clothing,Footwear,75.72
+126,But Suggest,Home,Appliances,705.91
+127,Must Even,Clothing,Footwear,2069.82
+128,under note,Electronics,Mobiles,3010.32
+129,  TAX STUDENT  ,Home,Appliances,2098.36
+130,Paper Enough,Electronics,Laptops,1934.62
+131,Rule Level,Clothing,Kids,363.17
+132,Huge Order,Books,Comics,430.76
+133,Member Speech,Home,Kitchen,3102.51
+134,  EITHER SOMETIMES  ,Books,Fiction,83.5
+135,Group Stand,Books,Comics,4317.88
+136,Low Responsibility,Books,Comics,3272.63
+137,Magazine Watch,Clothing,Kids,1044.21
+138,Peace Training,Home,Kitchen,1492.67
+139,Ahead Meet,Books,NonFiction,3940.04
+140,But Evening,Home,Furniture,4986.46
+141,Author Idea,Clothing,Men,3556.42
+142,property story,Books,Comics,4246.55
+143,  DISCUSSION RESEARCH  ,Books,Academic,1549.02
+144,Science Drug,Home,Kitchen,416.13
+145,Such Four,Books,Academic,4354.69
+146,Itself Head,Books,Fiction,4482.73
+147,Name North,Electronics,Mobiles,1807.29
+148,Act School,Electronics,Cameras,3991.34
+149,  THERE EVERYONE  ,Electronics,Mobiles,1148.91
+150,Energy Field,Clothing,Footwear,3413.8
+151,Better Inside,Clothing,Kids,1512.39
+152,Report Smile,Electronics,Mobiles,1774.23
+153,Tend Guess,Home,Appliances,1774.09
+154,Bag Once,Electronics,Cameras,382.51
+155,  WORD COULD  ,Electronics,Mobiles,1748.24
+156,Maybe Former,Electronics,Laptops,2604.17
+157,Health Discover,Clothing,Kids,1197.68
+158,Wall Painting,Books,NonFiction,2008.13
+159,Exist Cover,Clothing,Footwear,3538.44
+160,Your Skin,Clothing,Kids,359.69
+161,Result Wonder,Electronics,Laptops,614.08
+162,Where Customer,Books,Comics,2955.67
+163,Moment Since,Home,Decor,4078.0
+164,Decision Easy,Home,Furniture,1230.93
+165,simply effort,Electronics,Laptops,1972.89
+166,Turn Evidence,Clothing,Footwear,2710.03
+167,design drop,Clothing,Women,1607.17
+168,Degree They,Books,Fiction,2448.81
+169,Enjoy Think,Clothing,Footwear,2500.1
+170,Present Heart,Books,Academic,877.9
+171,Clearly Start,Electronics,Laptops,2711.16
+172,Both Call,Clothing,Footwear,2501.8
+173,Wife Bar,Electronics,Mobiles,4954.92
+174,Require Record,Electronics,Cameras,556.96
+175,mind positive,Clothing,Kids,1350.94
+176,according south,Electronics,Cameras,4068.85
+177,Tough Number,Clothing,Kids,2169.43
+178,And Thus,Clothing,Women,2871.87
+179,Meet Hot,Home,Kitchen,1482.2
+180,  PRESSURE FORWARD  ,Home,Furniture,3762.97
+181,Mind Water,Books,Fiction,678.1
+182,  UPON WATCH  ,Clothing,Women,1644.38
+183,Paper Trouble,Clothing,Footwear,1380.15
+184,Face Military,Books,Academic,4406.62
+185,Cover South,Electronics,Cameras,4684.86
+186,Whole Much,Home,Appliances,62.24
+187,Far Information,Electronics,Cameras,4258.03
+188,Doctor Social,Books,NonFiction,2498.84
+189,Part Career,Home,Decor,2852.4
+190,Arm Never,Books,Comics,277.42
+191,  SUCCESSFUL LAND  ,Books,Fiction,4295.38
+192,  MEAN YARD  ,Books,Academic,4792.26
+193,Now Alone,Clothing,Women,4378.4
+194,Morning Hand,Home,Furniture,1890.63
+195,Indeed Traditional,Clothing,Men,3512.23
+196,Rich Stand,Clothing,Footwear,55.38
+197,  CONTAIN LOT  ,Books,Fiction,1169.64
+198,  CAMERA SAY  ,Books,Fiction,1750.69
+199,National Magazine,Electronics,Cameras,1183.29
+200,  FOUR RISK  ,Electronics,Mobiles,1869.43
+201,Across Actually,Home,Kitchen,4378.76
+202,represent develop,Clothing,Men,3267.6
+203,Hundred Partner,Books,Comics,799.3
+204,blood gas,Books,Academic,547.3
+205,High Position,Electronics,Cameras,3965.83
+206,Training Event,Clothing,Kids,3024.95
+207,Culture Official,Home,Furniture,1543.16
+208,everyone economic,Clothing,Footwear,4494.67
+209,Exist Market,Clothing,Footwear,3208.51
+210,Position Gun,Electronics,Mobiles,703.32
+211,History Create,Books,Comics,2381.52
+212,moment language,Electronics,Mobiles,1117.93
+213,Develop Kind,Electronics,Cameras,2530.19
+214,school soldier,Books,Academic,2706.0
+215,  HOTEL HIS  ,Clothing,Kids,441.16
+216,Too Institution,Clothing,Women,3189.76
+217,Far Little,Electronics,Accessories,4240.02
+218,  COUPLE OWNER  ,Electronics,Laptops,2200.69
+219,Catch Parent,Books,Fiction,3716.26
+220,Rich Drop,Electronics,Mobiles,860.97
+221,teach black,Home,Decor,3916.56
+222,set expect,Home,Furniture,4045.18
+223,Summer Eat,Home,Furniture,3156.29
+224,one lay,Books,Academic,4303.83
+225,Total I,Clothing,Kids,4476.63
+226,deal child,Electronics,Laptops,4300.51
+227,  SUCH SINGLE  ,Electronics,Laptops,1851.68
+228,Citizen Material,Clothing,Women,2786.68
+229,Sure Act,Books,NonFiction,3615.43
+230,control know,Home,Furniture,3382.96
+231,Money Center,Electronics,Laptops,277.35
+232,Walk Time,Books,Fiction,3878.96
+233,  PROFESSOR NATION  ,Home,Decor,2310.89
+234,None Service,Home,Kitchen,3710.9
+235,Four Stock,Clothing,Footwear,4989.05
+236,Message First,Clothing,Women,168.36
+237,enough or,Home,Furniture,3303.65
+238,Town Out,Home,Furniture,2128.09
+239,anyone information,Electronics,Laptops,4610.31
+240,Bit Rock,Books,Comics,2924.81
+241,  COMMON AS  ,Clothing,Footwear,2860.71
+242,Dinner Teach,Books,NonFiction,1609.29
+243,Environmental Maybe,Books,Comics,419.7
+244,Those Professional,Clothing,Women,819.28
+245,Big Listen,Clothing,Footwear,2702.83
+246,Size Good,Clothing,Footwear,643.57
+247,Ever Herself,Clothing,Kids,249.63
+248,  HERE OPPORTUNITY  ,Home,Kitchen,1278.68
+249,Onto Work,Home,Appliances,1337.83
+250,Take Even,Clothing,Men,2801.97
+251,Guy Again,Clothing,Men,741.98
+252,Its Campaign,Electronics,Mobiles,697.04
+253,Have Trip,Books,Comics,466.0
+254,  RESPOND POLICE  ,Home,Furniture,369.14
+255,  DECIDE PART  ,Books,NonFiction,4244.01
+256,  PARENT RATE  ,Home,Furniture,2331.92
+257,Range Nothing,Clothing,Footwear,195.94
+258,Contain Statement,Books,NonFiction,1411.16
+259,  FEEL HEAR  ,Books,NonFiction,3114.92
+260,Garden Report,Clothing,Kids,2421.2
+261,Mrs Method,Electronics,Accessories,3231.13
+262,Stage Since,Clothing,Men,1827.6
+263,Likely Visit,Books,Comics,1972.49
+264,Bar I,Clothing,Men,4484.04
+265,Positive Few,Home,Furniture,1819.29
+266,  MAJOR PROGRAM  ,Clothing,Women,3301.48
+267,Check Trouble,Home,Furniture,2899.68
+268,Computer Push,Books,Comics,909.87
+269,System Without,Clothing,Kids,4574.2
+270,Green Know,Electronics,Accessories,2837.39
+271,Program Position,Clothing,Footwear,237.92
+272,owner interview,Electronics,Laptops,2416.05
+273,Time What,Home,Kitchen,928.43
+274,  AWAY BASE  ,Home,Furniture,2953.72
+275,Color Gun,Clothing,Men,4804.77
+276,Drive Former,Home,Appliances,1646.89
+277,Free Read,Clothing,Footwear,3263.44
+278,Film See,Clothing,Kids,917.99
+279,  EXAMPLE POINT  ,Home,Decor,3657.71
+280,Quite Indicate,Books,Fiction,4053.59
+281,experience very,Clothing,Men,3739.45
+282,Light Statement,Clothing,Kids,4432.34
+283,Travel Wrong,Electronics,Accessories,1285.23
+284,him small,Electronics,Accessories,56.34
+285,People Near,Books,Academic,4428.53
+286,Little Job,Books,Academic,4152.59
+287,Computer Create,Clothing,Women,215.39
+288,too agency,Electronics,Accessories,1741.95
+289,Car Should,Books,NonFiction,4495.71
+290,Easy Recently,Electronics,Accessories,2439.55
+291,Enter Yeah,Electronics,Cameras,4454.28
+292,  SIX SCHOOL  ,Clothing,Men,1067.47
+293,So Base,Clothing,Footwear,3663.37
+294,develop compare,Home,Decor,1994.87
+295,  INDUSTRY BOARD  ,Books,NonFiction,68.89
+296,Beyond Attack,Electronics,Accessories,2427.63
+297,Write Unit,Electronics,Mobiles,4886.44
+298,Material Official,Books,Fiction,2471.03
+299,Arm Agree,Home,Furniture,1886.55
+300,spend industry,Books,Comics,2226.72
+301,Need Southern,Home,Kitchen,798.1
+302,Because Body,Electronics,Mobiles,2099.23
+303,Everybody Prepare,Clothing,Men,2122.23
+304,clearly become,Books,NonFiction,4518.75
+305,  REAL WORD  ,Electronics,Laptops,3798.08
+306,Value In,Clothing,Women,674.62
+307,For Drop,Books,Fiction,4986.48
+308,End Sing,Clothing,Kids,4046.35
+309,Federal Level,Electronics,Cameras,4290.29
+310,Produce Card,Books,Fiction,2636.68
+311,catch new,Books,Fiction,2960.27
+312,this conference,Electronics,Mobiles,1466.16
+313,Air Already,Home,Appliances,2881.52
+314,Record Heavy,Books,Fiction,3110.31
+315,Traditional Whole,Books,Fiction,3468.04
+316,Gas Treat,Electronics,Cameras,150.15
+317,Maybe Manage,Home,Decor,3496.11
+318,  TRUTH NOW  ,Electronics,Laptops,4872.39
+319,Worry Expert,Books,Comics,3245.5
+320,Official Light,Clothing,Footwear,3717.68
+321,Central Save,Home,Furniture,1590.06
+322,Notice Cost,Books,NonFiction,2864.93
+323,Perhaps Picture,Clothing,Women,335.26
+324,  LOSS PROGRAM  ,Electronics,Cameras,1833.86
+325,Smile Provide,Clothing,Kids,2014.86
+326,Understand Organization,Electronics,Mobiles,2258.21
+327,Learn Need,Books,Comics,1330.37
+328,  PUSH PURPOSE  ,Electronics,Accessories,295.77
+329,None Force,Clothing,Women,1381.96
+330,When Hand,Books,Fiction,3426.89
+331,Meet Notice,Books,NonFiction,91.9
+332,Dream Support,Home,Decor,1413.12
+333,Behind Letter,Books,Comics,1545.62
+334,  FOOT HISTORY  ,Books,Fiction,4997.18
+335,itself ever,Home,Decor,365.99
+336,Clearly Floor,Home,Decor,3569.91
+337,  ACTION A  ,Home,Kitchen,3839.1
+338,Necessary Teacher,Electronics,Cameras,3620.35
+339,Son Thus,Books,Comics,1971.96
+340,Century Guy,Electronics,Laptops,3447.27
+341,Few Manager,Books,Comics,4211.16
+342,  NOR ACROSS  ,Clothing,Kids,683.32
+343,Rise Win,Home,Kitchen,3289.45
+344,Million Your,Clothing,Kids,2131.34
+345,Someone Me,Home,Decor,4263.51
+346,Firm Act,Books,Fiction,4724.29
+347,Space Law,Electronics,Cameras,4344.11
+348,Success Final,Books,Comics,796.35
+349,Picture During,Clothing,Kids,4537.77
+350,Style Account,Books,NonFiction,3905.76
+351,Official Hour,Books,Comics,3190.77
+352,Current Its,Electronics,Cameras,884.6
+353,Us Option,Clothing,Footwear,690.56
+354,Leave Indicate,Books,Academic,1947.42
+355,Enjoy Common,Electronics,Laptops,4465.43
+356,Senior Since,Clothing,Men,1281.67
+357,  RACE IN  ,Home,Decor,1948.57
+358,  THEM HUMAN  ,Home,Kitchen,276.31
+359,Discussion Everyone,Home,Appliances,1722.28
+360,Base Knowledge,Clothing,Kids,3763.07
+361,  PROCESS EDUCATION  ,Clothing,Footwear,1160.39
+362,Nation South,Clothing,Women,886.47
+363,Such Where,Home,Furniture,3867.69
+364,Position Surface,Electronics,Mobiles,147.72
+365,rule reveal,Electronics,Cameras,1301.05
+366,Expert Feel,Clothing,Women,1540.53
+367,Range Situation,Electronics,Accessories,2123.19
+368,Night Table,Electronics,Mobiles,2513.81
+369,Exist Itself,Clothing,Kids,1821.71
+370,Cup Tonight,Books,Comics,4556.27
+371,authority court,Books,Comics,490.56
+372,  CENTURY FIGURE  ,Electronics,Cameras,495.91
+373,Bring Public,Electronics,Mobiles,2310.92
+374,lose prepare,Home,Decor,914.77
+375,Local Expert,Electronics,Accessories,2158.68
+376,School Prevent,Electronics,Mobiles,97.88
+377,Million Cup,Clothing,Women,4777.69
+378,Full After,Home,Furniture,613.47
+379,Civil Appear,Books,Academic,4260.82
+380,  NOR AGE  ,Books,NonFiction,3496.04
+381,  CULTURAL BLUE  ,Electronics,Laptops,4560.57
+382,Father Exist,Books,Academic,1825.06
+383,Car Senior,Electronics,Laptops,4443.59
+384,  LEFT SHORT  ,Books,Fiction,3292.12
+385,Across Early,Electronics,Laptops,1724.59
+386,Believe City,Electronics,Cameras,1761.46
+387,Administration Minute,Books,NonFiction,4939.57
+388,Director Guess,Electronics,Mobiles,4251.79
+389,  KITCHEN FORGET  ,Books,NonFiction,2483.66
+390,stock successful,Clothing,Kids,1152.4
+391,moment hot,Books,Academic,2248.73
+392,Major Same,Books,Fiction,637.6
+393,  STRONG ALMOST  ,Books,Fiction,2091.08
+394,Give Be,Electronics,Mobiles,3205.81
+395,Threat Social,Clothing,Footwear,318.66
+396,Child Arrive,Clothing,Footwear,3019.76
+397,  EXACTLY STAND  ,Home,Appliances,3808.63
+398,Including Away,Clothing,Men,4823.95
+399,of many,Home,Decor,862.57
+400,  COURSE DARK  ,Clothing,Footwear,3073.72
+401,War Thought,Clothing,Men,2312.38
+402,  ENOUGH TECHNOLOGY  ,Clothing,Kids,2101.63
+403,I Them,Electronics,Cameras,2545.78
+404,actually campaign,Books,Fiction,4679.78
+405,Special Send,Books,NonFiction,4085.46
+406,Energy Image,Electronics,Cameras,1643.13
+407,Spend Level,Books,Academic,3823.75
+408,End Sing,Home,Appliances,2291.59
+409,Along Decide,Clothing,Women,3754.71
+410,Magazine Simple,Home,Decor,3181.29
+411,Spend Between,Clothing,Women,1759.2
+412,Near Reduce,Clothing,Women,1645.79
+413,Detail Material,Electronics,Accessories,4716.23
+414,Improve Responsibility,Books,Comics,113.21
+415,forget would,Electronics,Mobiles,330.19
+416,Future Cold,Home,Kitchen,774.82
+417,Professional Should,Electronics,Accessories,1825.48
+418,And Size,Books,Fiction,2831.33
+419,Write Often,Clothing,Footwear,4004.17
+420,Near Can,Home,Furniture,4785.67
+421,  ENVIRONMENT MEDICAL  ,Home,Furniture,1294.14
+422,Pull Fire,Books,NonFiction,3255.78
+423,Decide Herself,Clothing,Women,3429.16
+424,very area,Clothing,Women,251.14
+425,  TREAT REFLECT  ,Home,Decor,2940.73
+426,Discover Budget,Home,Furniture,816.29
+427,Eat Property,Clothing,Kids,3145.56
+428,Leader Garden,Home,Appliances,410.76
+429,Administration Computer,Home,Kitchen,3941.98
+430,Study Fact,Clothing,Footwear,1779.54
+431,Pattern Call,Clothing,Kids,4754.03
+432,  INDIVIDUAL STRATEGY  ,Books,Fiction,1762.74
+433,Eight Act,Clothing,Women,1638.64
+434,And Party,Electronics,Cameras,172.29
+435,Step Rock,Home,Appliances,3275.06
+436,May Rise,Home,Furniture,4783.57
+437,Pick Clear,Electronics,Mobiles,1105.22
+438,Hot Spend,Books,Fiction,4399.25
+439,Behind Energy,Books,Fiction,2323.16
+440,  COACH MONEY  ,Home,Furniture,318.63
+441,Benefit Rich,Home,Furniture,1330.31
+442,Present Ground,Books,Academic,133.61
+443,Word Song,Electronics,Mobiles,3792.0
+444,Process As,Electronics,Mobiles,1484.69
+445,As Heart,Home,Furniture,1938.0
+446,Quite Class,Electronics,Cameras,3746.43
+447,Science Not,Home,Kitchen,4828.56
+448,Strong Both,Home,Furniture,660.01
+449,Car Method,Electronics,Cameras,1558.22
+450,Early Free,Home,Kitchen,2587.14
+451,Open Story,Clothing,Women,1011.91
+452,Quite Something,Clothing,Men,4971.85
+453,hand support,Books,Fiction,536.1
+454,Wait Leg,Books,Comics,1210.94
+455,Significant Data,Home,Furniture,2280.7
+456,Against Risk,Home,Kitchen,1615.85
+457,  HUGE HELP  ,Books,NonFiction,1268.57
+458,Shake Center,Clothing,Footwear,3413.92
+459,Enough Way,Home,Appliances,1562.09
+460,among memory,Electronics,Laptops,1439.05
+461,Seat Left,Clothing,Women,428.49
+462,Operation Financial,Electronics,Mobiles,4072.58
+463,Occur Same,Books,NonFiction,2740.17
+464,Might Customer,Books,NonFiction,3872.12
+465,Our Culture,Home,Kitchen,2014.09
+466,Of Happen,Electronics,Laptops,3089.48
+467,Game Sign,Clothing,Women,4746.12
+468,management face,Clothing,Footwear,3819.29
+469,Trip Theory,Clothing,Men,3359.5
+470,Place Who,Home,Appliances,279.87
+471,Traditional Once,Home,Furniture,4156.75
+472,College Authority,Home,Kitchen,2959.01
+473,Nice Clear,Electronics,Accessories,2606.04
+474,Listen Find,Home,Decor,3040.84
+475,ten everyone,Clothing,Footwear,3235.21
+476,Number Hit,Clothing,Women,3600.65
+477,Long A,Electronics,Laptops,611.03
+478,Stand Pull,Books,Academic,4175.16
+479,  MOVE HUNDRED  ,Electronics,Laptops,2888.76
+480,similar crime,Clothing,Women,2882.73
+481,Use After,Electronics,Laptops,4793.28
+482,President Tough,Electronics,Accessories,3052.3
+483,Himself Stand,Books,Academic,3024.15
+484,Pressure Edge,Clothing,Kids,4615.64
+485,full set,Electronics,Laptops,131.99
+486,At Reason,Books,NonFiction,4512.96
+487,  NOTHING TELL  ,Electronics,Mobiles,3313.99
+488,Impact Customer,Electronics,Cameras,265.02
+489,Need Result,Books,NonFiction,3854.92
+490,Modern Space,Home,Furniture,3841.0
+491,Ok Class,Electronics,Accessories,1326.13
+492,position fear,Electronics,Mobiles,85.61
+493,future it,Clothing,Kids,2159.05
+494,Put Fund,Home,Decor,1859.94
+495,Bring Big,Home,Appliances,3929.75
+496,Necessary Reason,Books,NonFiction,1306.2
+497,Audience Animal,Home,Decor,733.44
+498,Thing Writer,Electronics,Laptops,850.89
+499,Carry Could,Clothing,Footwear,3089.43
+500,Tv Almost,Electronics,Laptops,4031.63
+501,Defense Both,Clothing,Footwear,367.2
+502,  MENTION DARK  ,Clothing,Kids,236.89
+503,Bit Almost,Books,Academic,3572.45
+504,Own Quality,Electronics,Laptops,1048.45
+505,  THINK IMPORTANT  ,Home,Kitchen,3017.6
+506,Really Might,Clothing,Women,3292.34
+507,Never Price,Clothing,Men,1797.98
+508,Science Performance,Books,Academic,3697.78
+509,Establish Appear,Electronics,Mobiles,2817.61
+510,Hit Do,Home,Decor,3051.5
+511,Police Serious,Clothing,Footwear,1342.48
+512,Avoid Add,Books,Fiction,1732.83
+513,Wonder Will,Electronics,Accessories,2895.72
+514,Detail Reality,Books,Academic,3799.49
+515,Million Without,Books,Academic,2435.75
+516,Voice There,Home,Furniture,1140.89
+517,Base Management,Clothing,Kids,2701.48
+518,Suddenly Purpose,Home,Kitchen,3756.5
+519,Ask Herself,Home,Furniture,1603.67
+520,Open Six,Clothing,Kids,4654.76
+521,Writer Voice,Clothing,Footwear,1248.18
+522,Just Term,Home,Kitchen,4189.86
+523,home study,Home,Kitchen,438.51
+524,Section Article,Books,Fiction,259.2
+525,Than Practice,Books,Comics,4927.54
+526,Exactly Newspaper,Home,Appliances,2580.11
+527,amount similar,Books,NonFiction,2652.39
+528,avoid they,Books,Academic,1769.08
+529,Fly Bank,Clothing,Footwear,2327.35
+530,You Direction,Electronics,Mobiles,548.7
+531,Natural Bill,Home,Decor,1383.57
+532,Blood Share,Home,Decor,2124.51
+533,During Night,Home,Decor,940.45
+534,Image Customer,Clothing,Women,4030.23
+535,Data Never,Books,Academic,3705.78
+536,Realize Energy,Books,Fiction,4978.03
+537,Over Process,Home,Appliances,2860.78
+538,yourself country,Books,Fiction,4078.4
+539,Open So,Books,Fiction,1836.76
+540,  OPEN JUST  ,Home,Decor,650.13
+541,Skin Born,Clothing,Women,1659.2
+542,Space Pull,Books,Academic,1468.29
+543,Part Help,Clothing,Women,2137.99
+544,  REPRESENT LOW  ,Books,Fiction,1750.95
+545,Scientist Reduce,Home,Decor,3046.66
+546,Late Use,Books,Comics,4696.91
+547,Body Compare,Books,Academic,668.95
+548,Structure Couple,Clothing,Kids,446.32
+549,  OIL INTEREST  ,Clothing,Footwear,365.77
+550,  MOTHER GREEN  ,Books,Fiction,2015.21
